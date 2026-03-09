@@ -143,7 +143,7 @@
                 msg.participants.forEach(participant => {
                     const flag = participant.username === username ? '✏️' : '';
                     const id = participant.username === username ? 'edit' : '';
-                    participantsDiv.innerHTML += `<div style="width: 25px; display: inline-block;" id="${id}">${flag}</div><div style="display: inline-block;"><div id="${id}-txt" style="font-weight: bold; width: 200px;display: inline-block;">${participant.username}</div> ${participant.vote}</div><br>`;
+                    participantsDiv.innerHTML += `<div style="width: 25px; display: inline-block;" id="${id}">${flag}</div><div style="display: inline-block;"><div id="${id}-txt" style="font-weight: bold; width: 350px;display: inline-block;">${participant.username}</div> ${participant.vote}</div><br>`;
                 });
 
                 document.getElementById('edit').addEventListener('click', function () {
