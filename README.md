@@ -19,18 +19,6 @@ $ docker build -t go-scrum-poker .
 $ docker run -p 8080:8080 go-scrum-poker
 ```
 
-### Local
-
-```bash
-$ git clone git@github.com:aloon/go-scrum-poker.git
-$ cd go-scrum-poker
-$ go get -u github.com/gin-gonic/gin
-$ go get -u github.com/gorilla/websocket
-$ go get -u github.com/gosimple/slug
-$ go get -u github.com/stretchr/testify
-$ go run main.go
-```
-
 ---
 
 <!-- badge -->
