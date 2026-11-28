@@ -53,6 +53,12 @@ func generateFunnyUsername() string {
 		"Gleeful",
 		"Happy-Go-Lucky",
 		"Zany",
+		"Delicious",
+		"Wonderful",
+		"Amazing",
+		"Gorgeous",
+		"Stunning",
+		"Divine",
 	}
 
 	var nouns = []string{
