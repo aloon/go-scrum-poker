@@ -1,6 +1,6 @@
 # Dockerfile.production
 
-FROM golang:1.20 as builder
+FROM golang:1.27 as builder
 
 ENV APP_HOME /go/src/go-scrum-poker
 
