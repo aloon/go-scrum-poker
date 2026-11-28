@@ -11,7 +11,7 @@ RUN go mod download
 RUN go mod verify
 RUN go build -o go-scrum-poker -buildvcs=false
 
-FROM golang:1.20
+FROM golang:1.27
 
 ENV APP_HOME /go/src/go-scrum-poker
 RUN mkdir -p "$APP_HOME"
